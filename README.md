@@ -123,9 +123,11 @@ docker-compose exec mysql mysql -uroot -proot
 
 ```
 
-### SELECTS:
+### Exemplos de SELECT:
 
+```sql
 USE gerenciador_projetos;
 SELECT * FROM projects;
 SELECT * FROM tasks;
 EXIT;
+```
